@@ -20,8 +20,9 @@ import { faTimes as farTimes } from '@fortawesome/pro-regular-svg-icons';
 import { faPlus as farPlus } from '@fortawesome/pro-regular-svg-icons';
 import { faMinus as farMinus } from '@fortawesome/pro-regular-svg-icons';
 import { faEnvelope as farEnvelope } from '@fortawesome/pro-regular-svg-icons';
+import { faExclamationTriangle } from '@fortawesome/pro-solid-svg-icons';
 
-library.add(farAngleDown, farAngleUp, farTimes, farPlus, farMinus, farEnvelope);
+library.add(farAngleDown, farAngleUp, farTimes, farPlus, farMinus, farEnvelope, faExclamationTriangle);
 
 import '../node_modules/@phila/pinboard/dist/index.css';
 import pinboard from '@pinboard';
