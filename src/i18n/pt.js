@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Encontre serviços e apoio perto de você",
+    "benefitsChanges": "Saiba o que você precisa saber sobre as mudanças importantes no <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> e nos <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>benefícios do SNAP</a>",
     "p0": "A Filadélfia tem muitos recursos para imigrantes e refugiados. Você pode obter ajuda com questões jurídicas, participar de eventos culturais, se inscrever em aulas de inglês e muito mais. Use essa ferramenta para encontrar organizações perto de você. Entre em contato com Welcoming Network <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'} phila.gov</a> para obter feedback.",
     "p1": "Para encontrar recursos para imigrantes e refugiados:",
     "ul1": {

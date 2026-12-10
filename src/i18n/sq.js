@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Gjeni shërbime dhe mbështetje pranë jush",
+    "benefitsChanges": "Mësoni çfarë duhet të dini për ndryshimet e rëndësishme në <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> dhe <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>përfitimet SNAP</a>",
     "p0": "Filadelfia ka shumë burime për emigrantët dhe refugjatët. Ju mund të merrni ndihmë për çështje ligjore, të merrni pjesë në ngjarje kulturore, të regjistroheni në klasat e anglishtes dhe më shumë. Përdorni këtë mjet për të gjetur organizata pranë jush. ContactwelComingNetwork <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'}</a> phila.gov për reagime.",
     "p1": "Për të gjetur burime për imigrantët dhe refugjatët:",
     "ul1": {

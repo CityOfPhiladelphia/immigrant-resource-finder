@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Tìm dịch vụ và hỗ trợ gần bạn",
+    "benefitsChanges": "Tìm hiểu những điều bạn cần biết về các thay đổi quan trọng đối với <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> và <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>phúc lợi SNAP</a>",
     "p0": "Philadelphia có nhiều nguồn lực cho người nhập cư và người tị nạn. Bạn có thể nhận trợ giúp về các vấn đề pháp lý, tham dự các sự kiện văn hóa, đăng ký các lớp học tiếng Anh và hơn thế nữa. Sử dụng công cụ này để tìm các tổ chức gần bạn. ContactEvercomingNetwork <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'}</a> phila.gov để được phản hồi.",
     "p1": "Để tìm nguồn tài nguyên nhập cư và tị nạn:",
     "ul1": {

@@ -104,7 +104,7 @@ const getCounts = () => {
           <font-awesome-icon icon="exclamation-triangle" class="fa-3x" />
         </div>
         <div class="column">
-          <p v-html="t('introPage.medicaidLink')" />
+          <p v-html="t('introPage.benefitsChanges')" />
         </div>
       </div>
 
