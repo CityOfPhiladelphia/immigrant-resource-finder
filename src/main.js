@@ -109,6 +109,7 @@ let $config = {
       'keyword',
     ],
     searchDistance: 3,
+    addressSuggestions: true,
     fuseThreshold: 0.3,
     fuseDistance: 500,
   },
