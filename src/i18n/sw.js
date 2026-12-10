@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Pata huduma na msaada ulio karibu nawe",
+    "benefitsChanges": "Jifunze unachohitaji kujua kuhusu mabadiliko makubwa katika <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> na <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>manufaa ya SNAP</a>",
     "p0": "Philadelphia ina rasilimali nyingi kwa wahamiaji na wakimbizi. Unaweza kupata msaada na masuala ya kisheria, kuhudhuria hafla za kitamaduni, kujisajili kwa madarasa ya Kiingereza, na zaidi. Tumia zana hii kupata mashirika karibu nawe. ContactwelComingNetwork <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'}</a> phila.gov kwa maoni.",
     "p1": "Ili kupata rasilimali za wahamiaji na wakimbizi:",
     "ul1": {

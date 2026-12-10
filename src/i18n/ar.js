@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "البحث عن الخدمات والدعم بالقرب منك",
+    "benefitsChanges": "تعرّف على ما تحتاج إلى معرفته بشأن التغييرات المهمة في <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> و<a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>مزايا SNAP</a>",
     "p0": "تمتلك فيلادلفيا العديد من الموارد للمهاجرين واللاجئين. يمكنك الحصول على مساعدة بشأن القضايا القانونية وحضور الأحداث الثقافية والاشتراك في دروس اللغة الإنجليزية والمزيد. استخدم هذه الأداة للعثور على المنظمات القريبة منك. اتصل بشبكة الترحيب <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'} phila.gov</a> للحصول على تعليقات.",
     "p1": "للعثور على موارد للمهاجرين واللاجئين:",
     "ul1": {
