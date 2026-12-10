@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Найдите услуги и поддержку рядом с вами",
+    "benefitsChanges": "Узнайте, что нужно знать о значительных изменениях в <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> и <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>пособиях SNAP</a>",
     "p0": "В Филадельфии есть много ресурсов для иммигрантов и беженцев. Вы можете получить помощь по юридическим вопросам, посетить культурные мероприятия, записаться на курсы английского языка и многое другое. Используйте этот инструмент, чтобы найти ближайшие к вам организации. Свяжитесь с WelcomingNetwork <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'}</a> phila.gov для получения обратной связи.",
     "p1": "Чтобы найти ресурсы для иммигрантов и беженцев, выполните следующие действия:",
     "ul1": {

@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Jwenn sèvis ak sipò toupre ou",
+    "benefitsChanges": "Aprann sa ou bezwen konnen sou gwo chanjman nan <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> ak <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>benefis SNAP</a>",
     "p0": "Philadelphia gen anpil resous pou imigran yo ak refijye yo. Ou ka jwenn èd ak pwoblèm legal, ale nan evènman kiltirèl, siyen pou klas angle, ak plis ankò. Sèvi ak zouti sa a pou jwenn òganizasyon tou pre ou. ContactwelComingNetwork <a target='_blank' href='mailto:WelcomingNetwork {'@'} phila.gov'> {'@'}</a> phila.gov pou fidbak.",
     "p1": "Pou jwenn resous imigran ak refijye:",
     "ul1": {

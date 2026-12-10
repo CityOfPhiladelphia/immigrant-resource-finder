@@ -99,6 +99,15 @@ const getCounts = () => {
   <div
     class="main-greeting"
   >
+      <div class="exclamation-holder columns is-mobile is-vcentered">
+        <div class="column is-narrow">
+          <font-awesome-icon icon="exclamation-triangle" class="fa-3x" />
+        </div>
+        <div class="column">
+          <p v-html="t('introPage.benefitsChanges')" />
+        </div>
+      </div>
+
       <div class="half-data-section">
         <p v-html="t('introPage.p0')" />
       </div>

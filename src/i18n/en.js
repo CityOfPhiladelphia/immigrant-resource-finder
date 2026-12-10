@@ -22,6 +22,7 @@ export default{
   },
   "introPage": {
     "section1Title": "Find services and support near you",
+    "benefitsChanges": "Learn what you need to know about significant changes to <a target='_blank' href='https://www.phila.gov/2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/'>Medicaid</a> and <a target='_blank' href='https://www.phila.gov/2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/'>SNAP benefits</a>",
     "p0": "Philadelphia has many resources for immigrants and refugees. You can get help with legal issues, attend cultural events, sign up for English classes, and more. Use this tool to find organizations near you. Contact <a target='_blank' href='mailto:WelcomingNetwork{'@'}phila.gov'>WelcomingNetwork{'@'}phila.gov</a> for feedback.",
     "p1": "To find immigrant and refugee resources:",
     "ul1": {
